@@ -20,24 +20,23 @@ These are the three call sites of the old overload. The patch takes only this ty
 
 ## Build and package
 
-`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud injector directory (Dalamud `13.0.0.16`, API 13). Installed .NET 9 SDK: `9.0.316`. The commands pass an explicit reference root.
+`$DALAMUD_HOME` (machine-local environment variable) points at the Taiwan Dalamud injector directory (Dalamud `13.0.0.16`, API 13). Installed .NET 9 SDK: `9.0.316`. The commands pass it explicitly as `DalamudLibPath`.
+
+Build command, run from the repository root:
 
 ```bash
-DALAMUD_LIB_PATH="${DALAMUD_HOME}\\"
-dotnet restore SortaKinda/SortaKinda.csproj --locked-mode \
-  "-p:DalamudLibPath=${DALAMUD_LIB_PATH}" --nologo
-dotnet build SortaKinda/SortaKinda.csproj -c Release --no-restore \
-  "-p:DalamudLibPath=${DALAMUD_LIB_PATH}" --nologo
+dotnet restore SortaKinda/SortaKinda.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build SortaKinda/SortaKinda.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
 ```
 
-Last verified (date: Not recorded):
+Last verified build: 2026-11-27, commit `a5ded0357`:
 
-- Locked restore passed for SortaKinda, KamiLib and KamiToolKit.
-- Release build passed with 10 obsolete-API warnings and no errors.
-- Package: `SortaKinda/bin/Release/SortaKinda/latest.zip`.
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 2.1.1.5.
-- `latest.zip` SHA-256: `91d47e00eaba81c0731531960a2a1c47426b21a9184c6d96a4b48abd2e452db5`.
+- Package: `SortaKinda/bin/Release/SortaKinda/latest.zip`.
+- `latest.zip` SHA-256: `ca2e517062fc9bf0d86375e3dc90e4bc74b705fafb9012bab4bd1a23d0f40fff`.
+
+This build supersedes the earlier `latest.zip` SHA-256 `91d47e00…`. An earlier build passed the locked restore for SortaKinda, KamiLib and KamiToolKit and the Release build with 10 obsolete-API warnings and no errors.
 
 ZIP timestamps are not deterministic, so a rebuild can change the checksum. Re-check the manifest and recompute the checksum after each build.
 
