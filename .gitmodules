@@ -3,4 +3,5 @@
 	url = https://github.com/MidoriKami/KamiLib
 [submodule "KamiToolKit"]
 	path = KamiToolKit
-	url = https://github.com/MidoriKami/KamiToolKit
+	url = https://github.com/EnderWolf50/KamiToolKit
+	branch = api13
