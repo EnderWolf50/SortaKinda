@@ -19,31 +19,31 @@ cdce6d9e4a	SortaKinda/Classes/InventorySlot.cs	22	preserve	-	ExdItem
 d51ff1de89	SortaKinda/Classes/SortingRule.cs	83	translate	P1	Level Filter		等級篩選	RangeFilter label, stored in configuration; translated where drawn
 ff0755ee8f	SortaKinda/Classes/SortingRule.cs	84	translate	P1	Item Level Filter	Item Level=物品品級#Addon:7873:0;Filter=篩選#Addon:16781:0	物品品級篩選	RangeFilter label, stored in configuration; translated where drawn
 c8df3a769a	SortaKinda/Classes/SortingRule.cs	85	translate	P1	Vendor Price Filter		商店價格篩選	RangeFilter label, stored in configuration; translated where drawn
-49f2dd16e6	SortaKinda/Classes/SortingRule.cs	198	translate	P1	Top		上方	Description attribute; translated at GetDescription call sites
-e3c769cb1b	SortaKinda/Classes/SortingRule.cs	201	translate	P1	Bottom		下方	Description attribute; translated at GetDescription call sites
-fcbd68756a	SortaKinda/Classes/SortingRule.cs	206	translate	P1	White	White=白色#Addon:1532:0	白色	Description attribute; translated at GetDescription call sites
-2c9ca39554	SortaKinda/Classes/SortingRule.cs	209	translate	P1	Green		綠色	Description attribute; translated at GetDescription call sites
-ca383465de	SortaKinda/Classes/SortingRule.cs	212	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	Description attribute; translated at GetDescription call sites
-f4fb858cb3	SortaKinda/Classes/SortingRule.cs	215	translate	P1	Purple		紫色	Description attribute; translated at GetDescription call sites
-1040ef5f7f	SortaKinda/Classes/SortingRule.cs	218	translate	P1	Pink	Pink=粉色#Addon:1533:0	粉色	Description attribute; translated at GetDescription call sites
-14351f9b12	SortaKinda/Classes/SortingRule.cs	223	translate	P1	Ascending	Ascending=昇冪#Addon:8043:0	昇冪	Description attribute; translated at GetDescription call sites
-9d17a49074	SortaKinda/Classes/SortingRule.cs	226	translate	P1	Descending	Descending=降冪#Addon:8044:0	降冪	Description attribute; translated at GetDescription call sites
-289e9f6327	SortaKinda/Classes/SortingRule.cs	231	translate	P1	Alphabetical	!Alphabetical=按好友名字排序#Addon:1675:0	字母順序	Description attribute; translated at GetDescription call sites
-ba40246b1c	SortaKinda/Classes/SortingRule.cs	234	translate	P1	Item Level	Item Level=物品品級#Addon:7873:0	物品品級	Description attribute; translated at GetDescription call sites
-4c655176fa	SortaKinda/Classes/SortingRule.cs	237	translate	P1	Rarity	Rarity=稀有度#Addon:1458:0	稀有度	Description attribute; translated at GetDescription call sites
-10ed168367	SortaKinda/Classes/SortingRule.cs	240	translate	P1	Sell Price		出售價格	Description attribute; translated at GetDescription call sites
-876e7ab578	SortaKinda/Classes/SortingRule.cs	243	translate	P1	Item Id	Item=物品#Addon:2167:0	物品ID	Description attribute; translated at GetDescription call sites
-94d7c8aa2a	SortaKinda/Classes/SortingRule.cs	246	translate	P1	Item Type	!Item Type=按道具種類排序#Addon:4647:0	物品種類	Description attribute; translated at GetDescription call sites
-5fa59c47bd	SortaKinda/Classes/SortingRule.cs	249	translate	P1	Level	Level=等級#Addon:335:0	等級	Description attribute; translated at GetDescription call sites
+49f2dd16e6	SortaKinda/Classes/SortingRule.cs	198	translate	P1	Top		上方	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+e3c769cb1b	SortaKinda/Classes/SortingRule.cs	201	translate	P1	Bottom		下方	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+fcbd68756a	SortaKinda/Classes/SortingRule.cs	206	translate	P1	White	White=白色#Addon:1532:0	白色	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:175; Description attribute; translated at GetDescription call sites
+2c9ca39554	SortaKinda/Classes/SortingRule.cs	209	translate	P1	Green		綠色	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:175; Description attribute; translated at GetDescription call sites
+ca383465de	SortaKinda/Classes/SortingRule.cs	212	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:175; Description attribute; translated at GetDescription call sites
+f4fb858cb3	SortaKinda/Classes/SortingRule.cs	215	translate	P1	Purple		紫色	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:175; Description attribute; translated at GetDescription call sites
+1040ef5f7f	SortaKinda/Classes/SortingRule.cs	218	translate	P1	Pink	Pink=粉色#Addon:1533:0	粉色	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:175; Description attribute; translated at GetDescription call sites
+14351f9b12	SortaKinda/Classes/SortingRule.cs	223	translate	P1	Ascending	Ascending=昇冪#Addon:8043:0	昇冪	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+9d17a49074	SortaKinda/Classes/SortingRule.cs	226	translate	P1	Descending	Descending=降冪#Addon:8044:0	降冪	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+289e9f6327	SortaKinda/Classes/SortingRule.cs	231	translate	P1	Alphabetical	!Alphabetical=按好友名字排序#Addon:1675:0	字母順序	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+ba40246b1c	SortaKinda/Classes/SortingRule.cs	234	translate	P1	Item Level	Item Level=物品品級#Addon:7873:0	物品品級	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+4c655176fa	SortaKinda/Classes/SortingRule.cs	237	translate	P1	Rarity	Rarity=稀有度#Addon:1458:0	稀有度	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+10ed168367	SortaKinda/Classes/SortingRule.cs	240	translate	P1	Sell Price		出售價格	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+876e7ab578	SortaKinda/Classes/SortingRule.cs	243	translate	P1	Item Id	Item=物品#Addon:2167:0	物品ID	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+94d7c8aa2a	SortaKinda/Classes/SortingRule.cs	246	translate	P1	Item Type	!Item Type=按道具種類排序#Addon:4647:0	物品種類	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
+5fa59c47bd	SortaKinda/Classes/SortingRule.cs	249	translate	P1	Level	Level=等級#Addon:335:0	等級	wrapped at use: SortaKinda/ViewComponents/SortingRuleView.cs:244; Description attribute; translated at GetDescription call sites
 9facc87321	SortaKinda/Classes/ToggleFilter.cs	23	internal-id	-				
-2803aec600	SortaKinda/Classes/ToggleFilter.cs	51	translate	P1	Untradable	Untradable=獨佔#Addon:495:0	獨佔	Description attribute; translated at GetDescription call sites
-184bfc4526	SortaKinda/Classes/ToggleFilter.cs	54	translate	P1	Dyeable	Dyeable=可染色#Addon:14631:0	可染色	Description attribute; translated at GetDescription call sites
-de8cb3ee0f	SortaKinda/Classes/ToggleFilter.cs	57	translate	P1	Unique	Unique=珍稀#Addon:393:0	珍稀	Description attribute; translated at GetDescription call sites
-c0ce450312	SortaKinda/Classes/ToggleFilter.cs	60	translate	P1	Collectable	Collectable=收藏品#Addon:1055:0	收藏品	Description attribute; translated at GetDescription call sites
-d299a69ca7	SortaKinda/Classes/ToggleFilter.cs	63	translate	P1	Repairable		可修理	Description attribute; translated at GetDescription call sites
-a6a194436a	SortaKinda/Classes/ToggleFilter.cs	68	translate	P1	Ignored		忽略	Description attribute; translated at GetDescription call sites
-6f778c4133	SortaKinda/Classes/ToggleFilter.cs	71	translate	P1	Allow		允許	Description attribute; translated at GetDescription call sites
-f089d6e7fb	SortaKinda/Classes/ToggleFilter.cs	74	translate	P1	Disallow		不允許	Description attribute; translated at GetDescription call sites
+2803aec600	SortaKinda/Classes/ToggleFilter.cs	51	translate	P1	Untradable	Untradable=獨佔#Addon:495:0	獨佔	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:17; Description attribute; translated at GetDescription call sites
+184bfc4526	SortaKinda/Classes/ToggleFilter.cs	54	translate	P1	Dyeable	Dyeable=可染色#Addon:14631:0	可染色	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:17; Description attribute; translated at GetDescription call sites
+de8cb3ee0f	SortaKinda/Classes/ToggleFilter.cs	57	translate	P1	Unique	Unique=珍稀#Addon:393:0	珍稀	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:17; Description attribute; translated at GetDescription call sites
+c0ce450312	SortaKinda/Classes/ToggleFilter.cs	60	translate	P1	Collectable	Collectable=收藏品#Addon:1055:0	收藏品	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:17; Description attribute; translated at GetDescription call sites
+d299a69ca7	SortaKinda/Classes/ToggleFilter.cs	63	translate	P1	Repairable		可修理	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:17; Description attribute; translated at GetDescription call sites
+a6a194436a	SortaKinda/Classes/ToggleFilter.cs	68	translate	P1	Ignored		忽略	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:27; Description attribute; translated at GetDescription call sites
+6f778c4133	SortaKinda/Classes/ToggleFilter.cs	71	translate	P1	Allow		允許	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:27; Description attribute; translated at GetDescription call sites
+f089d6e7fb	SortaKinda/Classes/ToggleFilter.cs	74	translate	P1	Disallow		不允許	wrapped at use: SortaKinda/Classes/ToggleFilter.cs:27; Description attribute; translated at GetDescription call sites
 bc2bed643a	SortaKinda/Controllers/InventoryController.cs	34	log	-	Type Not Implemented: {0}			
 f260c4a42d	SortaKinda/Controllers/InventorySorter.cs	27	log	-	Sorting Inventory: {0}			
 c509af26f0	SortaKinda/Controllers/InventorySorter.cs	45	log	-	Sorted {0} in {1}ms			
