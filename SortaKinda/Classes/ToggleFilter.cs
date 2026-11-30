@@ -14,17 +14,17 @@ public class ToggleFilter(PropertyFilter filter, ToggleFilterState state = Toggl
 
     public void DrawConfig() {
         ImGui.SetCursorPosY(ImGui.GetCursorPosY() + 3.0f * ImGuiHelpers.GlobalScale);
-        ImGui.TextUnformatted(Filter.GetDescription());
+        ImGui.TextUnformatted(Loc.T(Filter.GetDescription()));
         
         ImGui.SameLine(ImGui.GetContentRegionMax().X / 2.0f);
         
         ImGui.SetCursorPosY(ImGui.GetCursorPosY() - 3.0f * ImGuiHelpers.GlobalScale);
         ImGui.PushItemWidth(ImGui.GetContentRegionMax().X / 2.0f);
-        using var combo = ImRaii.Combo($"##{Filter.ToString()}Combo", State.GetDescription());
+        using var combo = ImRaii.Combo($"##{Filter.ToString()}Combo", Loc.T(State.GetDescription()));
         if (!combo) return;
         
         foreach(var value in Enum.GetValues<ToggleFilterState>()) {
-            if (ImGui.Selectable(value.GetDescription(), value == State)) {
+            if (ImGui.Selectable(Loc.T(value.GetDescription()), value == State)) {
                 State = value;
             }
         }

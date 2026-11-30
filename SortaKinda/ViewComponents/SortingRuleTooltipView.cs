@@ -26,8 +26,8 @@ public class SortingRuleTooltipView(SortingRule sortingRule) {
         if (sortingRule.Id is not SortController.DefaultId) {
             var itemFiltersString = GetAllowedItemsString();
 
-            ImGui.TextColored(KnownColor.Gray.Vector(), itemFiltersString.IsNullOrEmpty() ? "Any Item" : itemFiltersString);
-            ImGui.TextColored(KnownColor.Gray.Vector(), sortingRule.SortMode.GetDescription());
+            ImGui.TextColored(KnownColor.Gray.Vector(), itemFiltersString.IsNullOrEmpty() ? Loc.T("Any Item") : itemFiltersString);
+            ImGui.TextColored(KnownColor.Gray.Vector(), Loc.T(sortingRule.SortMode.GetDescription()));
         }
 
         ImGui.EndTooltip();
@@ -37,10 +37,10 @@ public class SortingRuleTooltipView(SortingRule sortingRule) {
         var strings = new[] {
             sortingRule.AllowedItemTypes.Count > 0 ? string.Join(", ", sortingRule.AllowedItemTypes.Select(type => Service.DataManager.GetExcelSheet<ItemUICategory>().GetRow(type).Name.ExtractText())) : string.Empty,
             sortingRule.AllowedNameRegexes.Count > 0 ? string.Join(", ", sortingRule.AllowedNameRegexes.Select(regex => @$"""{regex.Text}""")) : string.Empty,
-            sortingRule.AllowedItemRarities.Count > 0 ? string.Join(", ", sortingRule.AllowedItemRarities.Select(rarity => rarity.GetDescription())) : string.Empty,
-            sortingRule.ItemLevelFilter.Enable ? $"{sortingRule.ItemLevelFilter.MinValue} ilvl → {sortingRule.ItemLevelFilter.MaxValue} ilvl" : string.Empty,
-            sortingRule.VendorPriceFilter.Enable ? $"{sortingRule.VendorPriceFilter.MinValue} gil → {sortingRule.VendorPriceFilter.MaxValue} gil" : string.Empty,
-            sortingRule.LevelFilter.Enable ? $"{sortingRule.LevelFilter.MinValue} lvl → {sortingRule.LevelFilter.MaxValue} lvl" : string.Empty,
+            sortingRule.AllowedItemRarities.Count > 0 ? string.Join(", ", sortingRule.AllowedItemRarities.Select(rarity => Loc.T(rarity.GetDescription()))) : string.Empty,
+            sortingRule.ItemLevelFilter.Enable ? Loc.F("{0} ilvl → {1} ilvl", sortingRule.ItemLevelFilter.MinValue, sortingRule.ItemLevelFilter.MaxValue) : string.Empty,
+            sortingRule.VendorPriceFilter.Enable ? Loc.F("{0} gil → {1} gil", sortingRule.VendorPriceFilter.MinValue, sortingRule.VendorPriceFilter.MaxValue) : string.Empty,
+            sortingRule.LevelFilter.Enable ? Loc.F("{0} lvl → {1} lvl", sortingRule.LevelFilter.MinValue, sortingRule.LevelFilter.MaxValue) : string.Empty,
         };
 
         return string.Join("\n", strings

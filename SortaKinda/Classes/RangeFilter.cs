@@ -10,7 +10,7 @@ public class RangeFilter(string label, int minValue, int maxValue) {
     public int MinValue = minValue;
 
     public void DrawConfig() {
-        ImGui.TextUnformatted(Label);
+        ImGui.TextUnformatted(Loc.T(Label));
 
         ImGui.Checkbox($"##Enable{Label}", ref Enable);
         ImGui.SameLine(0, ImGui.GetStyle().ItemInnerSpacing.X * 2.0f);

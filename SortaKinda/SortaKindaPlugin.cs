@@ -21,6 +21,7 @@ public sealed class SortaKindaPlugin : IDalamudPlugin {
     
     public SortaKindaPlugin(IDalamudPluginInterface pluginInterface) {
         pluginInterface.Create<Service>();
+        Loc.Init(pluginInterface);
 
         System.NativeController = new NativeController(Service.PluginInterface);
         System.SystemConfig = new SystemConfig();
@@ -58,6 +59,7 @@ public sealed class SortaKindaPlugin : IDalamudPlugin {
         Service.GameInventory.InventoryChanged -= OnInventoryChanged;
 
         System.WindowManager.Dispose();
+        Loc.Dispose();
         System.ModuleController.Dispose();
         System.SortingThreadController.Dispose();
         System.CommandManager.Dispose();
@@ -118,21 +120,21 @@ public sealed class SortaKindaPlugin : IDalamudPlugin {
             lastSortCommand = DateTime.UtcNow;
         }
         else {
-            Service.ChatGui.PrintError($"Attempted to sort too soon after last sort. Try again in {10 - timeSinceLastSort.Seconds} seconds.");
+            Service.ChatGui.PrintError(Loc.F("Attempted to sort too soon after last sort. Try again in {0} seconds.", 10 - timeSinceLastSort.Seconds));
         }
     }
     
     public static void DrawConfig() {
-        var settingsChanged = ImGui.Checkbox("Sort on Item Added", ref System.SystemConfig.SortOnItemAdded);
-        settingsChanged |= ImGui.Checkbox("Sort on Item Removed", ref System.SystemConfig.SortOnItemRemoved);
-        settingsChanged |= ImGui.Checkbox("Sort on Item Changed", ref System.SystemConfig.SortOnItemChanged);
-        settingsChanged |= ImGui.Checkbox("Sort on Item Moved", ref System.SystemConfig.SortOnItemMoved);
-        settingsChanged |= ImGui.Checkbox("Sort on Item Merged", ref System.SystemConfig.SortOnItemMerged);
-        settingsChanged |= ImGui.Checkbox("Sort on Item Split", ref System.SystemConfig.SortOnItemSplit);
-        settingsChanged |= ImGui.Checkbox("Sort on Zone Change", ref System.SystemConfig.SortOnZoneChange);
-        settingsChanged |= ImGui.Checkbox("Sort on Job Change", ref System.SystemConfig.SortOnJobChange);
-        settingsChanged |= ImGui.Checkbox("Sort on Login", ref System.SystemConfig.SortOnLogin);
-        settingsChanged |= ImGui.Checkbox("Reorder Unsorted Items", ref System.SystemConfig.ReorderUnsortedItems);
+        var settingsChanged = ImGui.Checkbox(Loc.T("Sort on Item Added"), ref System.SystemConfig.SortOnItemAdded);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Item Removed"), ref System.SystemConfig.SortOnItemRemoved);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Item Changed"), ref System.SystemConfig.SortOnItemChanged);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Item Moved"), ref System.SystemConfig.SortOnItemMoved);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Item Merged"), ref System.SystemConfig.SortOnItemMerged);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Item Split"), ref System.SystemConfig.SortOnItemSplit);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Zone Change"), ref System.SystemConfig.SortOnZoneChange);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Job Change"), ref System.SystemConfig.SortOnJobChange);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Sort on Login"), ref System.SystemConfig.SortOnLogin);
+        settingsChanged |= ImGui.Checkbox(Loc.T("Reorder Unsorted Items"), ref System.SystemConfig.ReorderUnsortedItems);
 
         if (settingsChanged) {
             SaveConfig();

@@ -27,26 +27,26 @@ public class SortControllerView(SortController sortingController) {
         var sortButtonSize = ImGuiHelpers.ScaledVector2(100.0f, 23.0f);
 
         ImGui.SetCursorPosY(ImGui.GetCursorPosY() + 3.0f * ImGuiHelpers.GlobalScale);
-        ImGui.TextUnformatted("Sorting Rules");
+        ImGui.TextUnformatted(Loc.T("Sorting Rules"));
 
         ImGui.SameLine(ImGui.GetContentRegionAvail().X - importExportButtonSize.X * 3.0f - sortButtonSize.X - ImGui.GetStyle().ItemSpacing.X * 3.0f);
 
-        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Question, "HelpButton", importExportButtonSize, "Open Help Window")) {
+        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Question, "HelpButton", importExportButtonSize, Loc.T("Open Help Window"))) {
             System.WindowManager.AddWindow(new TutorialWindow(), WindowFlags.OpenImmediately);
         }
 
         ImGui.SameLine();
-        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Clipboard, "ImportButton", importExportButtonSize, "Import rules from clipboard")) {
+        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Clipboard, "ImportButton", importExportButtonSize, Loc.T("Import rules from clipboard"))) {
             ImportRules();
         }
         
         ImGui.SameLine();
-        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.ExternalLinkAlt, "ExportButton", importExportButtonSize, "Export rules to clipboard")) {
+        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.ExternalLinkAlt, "ExportButton", importExportButtonSize, Loc.T("Export rules to clipboard"))) {
             ExportRules();
         }
 
         ImGui.SameLine();
-        if (ImGui.Button("Sort All", sortButtonSize)) {
+        if (ImGui.Button(Loc.T("Sort All"), sortButtonSize)) {
             sortingController.SortAllInventories();
         }
 
@@ -61,13 +61,13 @@ public class SortControllerView(SortController sortingController) {
             var uncompressed = Util.DecompressString(decodedString);
 
             if (uncompressed.IsNullOrEmpty()) {
-                Service.ChatGui.PrintError("Tried to import sorting rules, but got nothing, try copying the code again.");
+                Service.ChatGui.PrintError(Loc.T("Tried to import sorting rules, but got nothing, try copying the code again."));
                 return;
             }
 
             if (JsonSerializer.Deserialize<ClipboardRules>(uncompressed, SerializerOptions) is { } clipboardData) {
                 if (clipboardData.Rules.Length is 0) {
-                    Service.ChatGui.PrintError("Tried to import sorting rules, but got nothing, try copying the code again.");
+                    Service.ChatGui.PrintError(Loc.T("Tried to import sorting rules, but got nothing, try copying the code again."));
                     return;
                 }
 
@@ -80,8 +80,8 @@ public class SortControllerView(SortController sortingController) {
                     }
                 }
 
-                Service.ChatGui.Print($"Received {clipboardData.Rules.Length} sorting rules from clipboard. ", "Import");
-                Service.ChatGui.Print($"Added {addedCount} new sorting rules.", "Import");
+                Service.ChatGui.Print(Loc.F("Received {0} sorting rules from clipboard. ", clipboardData.Rules.Length), Loc.T("Import"));
+                Service.ChatGui.Print(Loc.F("Added {0} new sorting rules.", addedCount), Loc.T("Import"));
                 sortingController.SaveConfig();
 
                 var mainInventoryModule = System.ModuleController.GetModule<MainInventoryModule>();
@@ -96,7 +96,7 @@ public class SortControllerView(SortController sortingController) {
             }
         }
         catch (Exception e) {
-            Service.ChatGui.PrintError("Something went wrong trying to import rules, check you copied the code correctly.");
+            Service.ChatGui.PrintError(Loc.T("Something went wrong trying to import rules, check you copied the code correctly."));
             Service.Log.Error(e, "Handled exception while importing rules.");
         }
     }
@@ -116,7 +116,7 @@ public class SortControllerView(SortController sortingController) {
         var compressed = Util.CompressString(jsonString);
         ImGui.SetClipboardText(Convert.ToBase64String(compressed));
 
-        Service.ChatGui.Print($"Exported {data.Rules.Length} rules to clipboard.", "Export");
+        Service.ChatGui.Print(Loc.F("Exported {0} rules to clipboard.", data.Rules.Length), Loc.T("Export"));
     }
 
     private void DrawRules() 

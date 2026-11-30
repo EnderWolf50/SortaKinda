@@ -15,6 +15,7 @@
 
 - `KamiToolKit/NodeParts/Timeline.cs` (fork commit `958d7b0`): cast the animation label ID to `ushort` in `PlayAnimation` and `StopAnimation`. The Taiwan `$DALAMUD_HOME` FFXIVClientStructs exposes `AtkTimeline.PlayAnimation` with a `ushort` label ID and marks the old `byte` overload as a compile error (`CS0619`).
 - `KamiToolKit/Nodes/Image/GifImageNode.cs` (fork commit `958d7b0`): cast the GIF animation label ID to `ushort`, for the same `CS0619` error.
+- Traditional Chinese (Taiwan) interface localization: added `SortaKinda/Loc.cs`, embedded `SortaKinda/Localization/zh-TW.json` (119 catalog entries) in `SortaKinda/SortaKinda.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of `SortaKindaPlugin.cs`, `Addons/`, `Classes/RangeFilter.cs`, `Classes/ToggleFilter.cs`, `ViewComponents/` and `Windows/` in `Loc.T`/`Loc.F`, active only while Dalamud's `UiLanguage` is `tw`. `[Description]` enum labels and `RangeFilter` labels, which are stored in configuration, stay English in source and are translated where drawn; the tutorial texts became properties joining `Loc.T` fragments. Default rule names (`Unsorted`, `New Rule`) stay English, since they are stored in configuration. Hard-coded: `Punchline` and `Description` in `SortaKinda/SortaKinda.json`. Strings inside the `KamiLib` and `KamiToolKit` submodules stay English.
 
 These are the three call sites of the old overload. The patch takes only this type correction from `6b59791` instead of advancing the submodule through unrelated later changes. `.gitmodules` points `KamiToolKit` at the fork, so `git submodule update --init` checks out the patched commit.
 
@@ -51,6 +52,7 @@ Pending in the Taiwan client:
 3. Sorting moves the intended items without corrupting inventory order data.
 4. Character-specific configuration loads and saves.
 5. Sort-on-login, job-change and zone-change triggers behave as configured.
+6. With Dalamud's language set to `tw`, the configuration window, rule configuration window, tutorial, sort buttons and tooltips on the inventory and armoury windows, and the import, export and sort-cooldown chat messages show Traditional Chinese; after switching Dalamud to English and reopening the windows (sort buttons: reopen the inventory), they show English.
 
 Do not replace a missing Taiwan signature with bytes from a newer client. Capture evidence from the target executable or a real in-game failure before changing signature-bearing code.
 

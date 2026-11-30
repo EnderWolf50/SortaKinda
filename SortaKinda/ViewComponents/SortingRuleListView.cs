@@ -130,7 +130,7 @@ public class SortingRuleListView(SortController sortController, List<SortingRule
         }
 
         if (ImGui.IsItemHovered(ImGuiHoveredFlags.AllowWhenDisabled)) {
-            ImGui.SetTooltip("Hold Shift + Control while clicking to delete this rule");
+            ImGui.SetTooltip(Loc.T("Hold Shift + Control while clicking to delete this rule"));
         }
     }
 

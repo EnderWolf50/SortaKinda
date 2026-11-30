@@ -1,0 +1,229 @@
+id	file	line	state	priority	en	terms	zh	note
+47397f6582	SortaKinda/Addons/ArmouryBoardController.cs	15	preserve	-	ArmouryBoard			
+5440fac3da	SortaKinda/Addons/ArmouryBoardController.cs	30	translate	P1	Sort	Sort=排序#Addon:13732:0	排序	
+51b94b9af9	SortaKinda/Addons/ArmouryBoardController.cs	33	translate	P1	SortaKinda: Sort all Inventories		SortaKinda：整理所有物品欄	
+1c8642a075	SortaKinda/Addons/InventoryController.cs	15	internal-id	-	Inventory	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0		addon name
+5b6a85cacf	SortaKinda/Addons/InventoryController.cs	34	translate	P1	SortaKinda: Sort all Inventories		SortaKinda：整理所有物品欄	
+fcaebc02fe	SortaKinda/Addons/InventoryExpansionController.cs	15	preserve	-	InventoryExpansion			
+cfa6bc96af	SortaKinda/Addons/InventoryExpansionController.cs	25	translate	P1	Sort	Sort=排序#Addon:13732:0	排序	
+2bf0268939	SortaKinda/Addons/InventoryExpansionController.cs	28	translate	P1	SortaKinda: Sort all Inventories		SortaKinda：整理所有物品欄	
+aad0d841ec	SortaKinda/Addons/InventoryLargeController.cs	15	preserve	-	InventoryLarge			
+dd86cf1014	SortaKinda/Addons/InventoryLargeController.cs	25	translate	P1	Sort	Sort=排序#Addon:13732:0	排序	
+afaa68e0f7	SortaKinda/Addons/InventoryLargeController.cs	28	translate	P1	SortaKinda: Sort all Inventories		SortaKinda：整理所有物品欄	
+41498af56d	SortaKinda/Classes/InventoryGrid.cs	21	log	-	Detected inventory inventory size larger than current config for {0}, updating.			
+cdce6d9e4a	SortaKinda/Classes/InventorySlot.cs	22	preserve	-	ExdItem			
+4610ddf459	SortaKinda/Classes/RangeFilter.cs	15	internal-id	-				
+84a7647c7e	SortaKinda/Classes/RangeFilter.cs	19	internal-id	-				
+30c05cd2b9	SortaKinda/Classes/RangeFilter.cs	23	internal-id	-				
+8c21c86637	SortaKinda/Classes/SortingRule.cs	78	preserve	-	New Rule			default rule name stored in configuration
+d51ff1de89	SortaKinda/Classes/SortingRule.cs	83	translate	P1	Level Filter		等級篩選	RangeFilter label, stored in configuration; translated where drawn
+ff0755ee8f	SortaKinda/Classes/SortingRule.cs	84	translate	P1	Item Level Filter	Item Level=物品品級#Addon:7873:0;Filter=篩選#Addon:16781:0	物品品級篩選	RangeFilter label, stored in configuration; translated where drawn
+c8df3a769a	SortaKinda/Classes/SortingRule.cs	85	translate	P1	Vendor Price Filter		商店價格篩選	RangeFilter label, stored in configuration; translated where drawn
+49f2dd16e6	SortaKinda/Classes/SortingRule.cs	198	translate	P1	Top		上方	Description attribute; translated at GetDescription call sites
+e3c769cb1b	SortaKinda/Classes/SortingRule.cs	201	translate	P1	Bottom		下方	Description attribute; translated at GetDescription call sites
+fcbd68756a	SortaKinda/Classes/SortingRule.cs	206	translate	P1	White	White=白色#Addon:1532:0	白色	Description attribute; translated at GetDescription call sites
+2c9ca39554	SortaKinda/Classes/SortingRule.cs	209	translate	P1	Green		綠色	Description attribute; translated at GetDescription call sites
+ca383465de	SortaKinda/Classes/SortingRule.cs	212	translate	P1	Blue	Blue=藍色#Addon:1535:0	藍色	Description attribute; translated at GetDescription call sites
+f4fb858cb3	SortaKinda/Classes/SortingRule.cs	215	translate	P1	Purple		紫色	Description attribute; translated at GetDescription call sites
+1040ef5f7f	SortaKinda/Classes/SortingRule.cs	218	translate	P1	Pink	Pink=粉色#Addon:1533:0	粉色	Description attribute; translated at GetDescription call sites
+14351f9b12	SortaKinda/Classes/SortingRule.cs	223	translate	P1	Ascending	Ascending=昇冪#Addon:8043:0	昇冪	Description attribute; translated at GetDescription call sites
+9d17a49074	SortaKinda/Classes/SortingRule.cs	226	translate	P1	Descending	Descending=降冪#Addon:8044:0	降冪	Description attribute; translated at GetDescription call sites
+289e9f6327	SortaKinda/Classes/SortingRule.cs	231	translate	P1	Alphabetical	!Alphabetical=按好友名字排序#Addon:1675:0	字母順序	Description attribute; translated at GetDescription call sites
+ba40246b1c	SortaKinda/Classes/SortingRule.cs	234	translate	P1	Item Level	Item Level=物品品級#Addon:7873:0	物品品級	Description attribute; translated at GetDescription call sites
+4c655176fa	SortaKinda/Classes/SortingRule.cs	237	translate	P1	Rarity	Rarity=稀有度#Addon:1458:0	稀有度	Description attribute; translated at GetDescription call sites
+10ed168367	SortaKinda/Classes/SortingRule.cs	240	translate	P1	Sell Price		出售價格	Description attribute; translated at GetDescription call sites
+876e7ab578	SortaKinda/Classes/SortingRule.cs	243	translate	P1	Item Id	Item=物品#Addon:2167:0	物品ID	Description attribute; translated at GetDescription call sites
+94d7c8aa2a	SortaKinda/Classes/SortingRule.cs	246	translate	P1	Item Type	!Item Type=按道具種類排序#Addon:4647:0	物品種類	Description attribute; translated at GetDescription call sites
+5fa59c47bd	SortaKinda/Classes/SortingRule.cs	249	translate	P1	Level	Level=等級#Addon:335:0	等級	Description attribute; translated at GetDescription call sites
+9facc87321	SortaKinda/Classes/ToggleFilter.cs	23	internal-id	-				
+2803aec600	SortaKinda/Classes/ToggleFilter.cs	51	translate	P1	Untradable	Untradable=獨佔#Addon:495:0	獨佔	Description attribute; translated at GetDescription call sites
+184bfc4526	SortaKinda/Classes/ToggleFilter.cs	54	translate	P1	Dyeable	Dyeable=可染色#Addon:14631:0	可染色	Description attribute; translated at GetDescription call sites
+de8cb3ee0f	SortaKinda/Classes/ToggleFilter.cs	57	translate	P1	Unique	Unique=珍稀#Addon:393:0	珍稀	Description attribute; translated at GetDescription call sites
+c0ce450312	SortaKinda/Classes/ToggleFilter.cs	60	translate	P1	Collectable	Collectable=收藏品#Addon:1055:0	收藏品	Description attribute; translated at GetDescription call sites
+d299a69ca7	SortaKinda/Classes/ToggleFilter.cs	63	translate	P1	Repairable		可修理	Description attribute; translated at GetDescription call sites
+a6a194436a	SortaKinda/Classes/ToggleFilter.cs	68	translate	P1	Ignored		忽略	Description attribute; translated at GetDescription call sites
+6f778c4133	SortaKinda/Classes/ToggleFilter.cs	71	translate	P1	Allow		允許	Description attribute; translated at GetDescription call sites
+f089d6e7fb	SortaKinda/Classes/ToggleFilter.cs	74	translate	P1	Disallow		不允許	Description attribute; translated at GetDescription call sites
+bc2bed643a	SortaKinda/Controllers/InventoryController.cs	34	log	-	Type Not Implemented: {0}			
+f260c4a42d	SortaKinda/Controllers/InventorySorter.cs	27	log	-	Sorting Inventory: {0}			
+c509af26f0	SortaKinda/Controllers/InventorySorter.cs	45	log	-	Sorted {0} in {1}ms			
+c52ff4b80f	SortaKinda/Controllers/InventorySorter.cs	46	log	-	Exception Caught During Sorting '{0}'	Caught=釣魚數#Addon:13635:0		
+f9fd667c43	SortaKinda/Controllers/SortController.cs	16	preserve	-	Unsorted			default rule name stored in configuration
+2a1a3536d3	SortaKinda/Controllers/SortController.cs	22	internal-id	-	Default			DefaultId
+d3ac5eed3f	SortaKinda/Controllers/SortController.cs	35	preserve	-	Unsorted			default rule name stored in configuration
+c425df526e	SortaKinda/Controllers/SortController.cs	62	parser	-	Unsorted			
+3b5554a8a0	SortaKinda/Controllers/SortController.cs	68	preserve	-	SortingRules.config.json			
+c076c539ad	SortaKinda/Controllers/SortController.cs	71	preserve	-	SortingRules.config.json			
+cff115b722	SortaKinda/Controllers/SortingThreadController.cs	33	log	-	Launching sorting tasks. {0} Tasks Pending.			
+22ded4179e	SortaKinda/Controllers/SortingThreadController.cs	36	log	-	Starting Task			
+191598a258	SortaKinda/Controllers/SortingThreadController.cs	40	log	-	Scheduling Continuation			
+aa613512cf	SortaKinda/Controllers/SortingThreadController.cs	46	log	-	Continuing!			
+f7bdf44c45	SortaKinda/Controllers/SortingThreadController.cs	49	log	-	Marked ItemODR as changed.			
+f22aa1a2d5	SortaKinda/Modules/ModuleBase.cs	84	log	-	[{0}] Loading Module			
+4ea95e2857	SortaKinda/Modules/ModuleBase.cs	134	preserve	-	{0}.config.json			
+8b8512c26a	SortaKinda/Modules/ModuleBase.cs	137	preserve	-	{0}.config.json			
+67ff432537	SortaKinda/Modules/ModuleBase.cs	141	preserve	-	MainInventory			
+a5f16aded4	SortaKinda/Modules/ModuleBase.cs	144	preserve	-	ArmoryInventory			
+17732f819f	SortaKinda/SortaKinda.json	4	hardcoded	P0	Total customization of your inventory		完全自訂你的物品欄	
+55653d3a2e	SortaKinda/SortaKinda.json	5	hardcoded	P0	Sort your inventory however you want and keep it sorted.		依你想要的方式整理物品欄，並讓它保持整理好的狀態。	
+3bcb2af9ed	SortaKinda/SortaKindaPlugin.cs	31	preserve	-	sortakinda			command
+61c859d126	SortaKinda/SortaKindaPlugin.cs	31	preserve	-	sorta			command
+b308a909c7	SortaKinda/SortaKindaPlugin.cs	36	preserve	-	/sort			
+f3e57c4c0c	SortaKinda/SortaKindaPlugin.cs	91	preserve	-	RetainerItemTransferProgress			
+3ccb058c30	SortaKinda/SortaKindaPlugin.cs	123	translate	P0	Attempted to sort too soon after last sort. Try again in {0} seconds.		距離上次排序太近。請在 {0} 秒後再試。	
+f9f9499207	SortaKinda/SortaKindaPlugin.cs	128	translate	P1	Sort on Item Added	Item=物品#Addon:2167:0	物品增加時排序	
+f94bf9efab	SortaKinda/SortaKindaPlugin.cs	129	translate	P1	Sort on Item Removed	Item=物品#Addon:2167:0	物品移除時排序	
+b27ab84070	SortaKinda/SortaKindaPlugin.cs	130	translate	P1	Sort on Item Changed	Item=物品#Addon:2167:0	物品變更時排序	
+39292d3423	SortaKinda/SortaKindaPlugin.cs	131	translate	P1	Sort on Item Moved	Item=物品#Addon:2167:0	物品移動時排序	
+0c74076ec8	SortaKinda/SortaKindaPlugin.cs	132	translate	P1	Sort on Item Merged	Item=物品#Addon:2167:0	物品合併時排序	
+b24caad4df	SortaKinda/SortaKindaPlugin.cs	133	translate	P1	Sort on Item Split	Item=物品#Addon:2167:0	物品拆分時排序	
+a85210bc55	SortaKinda/SortaKindaPlugin.cs	134	translate	P1	Sort on Zone Change		切換區域時排序	
+10bb12240a	SortaKinda/SortaKindaPlugin.cs	135	translate	P1	Sort on Job Change	JOB CHANGE=更換特職#Addon:1124:0	更換特職時排序	
+e01942d530	SortaKinda/SortaKindaPlugin.cs	136	translate	P1	Sort on Login	Login=登入#Addon:2580:0	登入時排序	
+f78b77186b	SortaKinda/SortaKindaPlugin.cs	137	translate	P1	Reorder Unsorted Items	Items=物品#Addon:3650:0	重新排序 Unsorted 物品	'Unsorted' is the default rule name, kept in English
+ab28283715	SortaKinda/SortaKindaPlugin.cs	145	preserve	-	System.config.json			
+c812e3c86e	SortaKinda/SortaKindaPlugin.cs	148	preserve	-	System.config.json			
+04832b26d5	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	36	preserve	-	ui/uld/ArmouryBoard.uld			game texture path
+0d6e9b738b	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	38	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+26617f6711	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	39	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+30368b6eef	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	40	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+9b48272187	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	41	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+e8feca9322	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	42	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+a172c18fc2	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	43	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+8100688a7d	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	45	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+dc465b90e0	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	46	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+6e83b28a93	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	47	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+494cd0f3b5	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	48	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+622512f263	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	49	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+36088e8b5f	SortaKinda/ViewComponents/ArmoryInventoryGridView.cs	50	preserve	-	ui/uld/ArmouryBoard_hr1.tex			game texture path
+74d17fc639	SortaKinda/ViewComponents/IInventoryConfigurationTab.cs	9	internal-id	-				
+c264c9b907	SortaKinda/ViewComponents/IInventoryConfigurationTab.cs	20	internal-id	-				
+c2b6dcf3f7	SortaKinda/ViewComponents/IInventoryConfigurationTab.cs	27	internal-id	-				
+223058c7dc	SortaKinda/ViewComponents/IOneColumnRuleConfigurationTab.cs	10	internal-id	-				
+4e8a4a54d2	SortaKinda/ViewComponents/ITwoColumnRuleConfigurationTab.cs	12	internal-id	-				
+62606857b4	SortaKinda/ViewComponents/SortControllerView.cs	30	translate	P1	Sorting Rules		排序規則	
+d965a0cd1c	SortaKinda/ViewComponents/SortControllerView.cs	34	preserve	-	HelpButton			
+68c892e677	SortaKinda/ViewComponents/SortControllerView.cs	34	translate	P1	Open Help Window		開啟說明視窗	
+719ecd55a2	SortaKinda/ViewComponents/SortControllerView.cs	39	preserve	-	ImportButton			
+8befb747a7	SortaKinda/ViewComponents/SortControllerView.cs	39	translate	P1	Import rules from clipboard		從剪貼簿匯入規則	
+1876b2812e	SortaKinda/ViewComponents/SortControllerView.cs	44	preserve	-	ExportButton			
+2d012b52c5	SortaKinda/ViewComponents/SortControllerView.cs	44	translate	P1	Export rules to clipboard		將規則匯出至剪貼簿	
+147f016fb8	SortaKinda/ViewComponents/SortControllerView.cs	49	translate	P1	Sort All		全部排序	
+f4dd9b0f86	SortaKinda/ViewComponents/SortControllerView.cs	64	translate	P0	Tried to import sorting rules, but got nothing, try copying the code again.		嘗試匯入排序規則，但沒有取得任何內容，請再次複製代碼。	
+4b33272e7f	SortaKinda/ViewComponents/SortControllerView.cs	70	translate	P0	Tried to import sorting rules, but got nothing, try copying the code again.		嘗試匯入排序規則，但沒有取得任何內容，請再次複製代碼。	
+c0aa95670c	SortaKinda/ViewComponents/SortControllerView.cs	83	translate	P0	Received {0} sorting rules from clipboard. 	!Received=日期#Addon:11811:0;!Received=已獲得#Addon:12466:0	從剪貼簿收到 {0} 條排序規則。	
+64c64b1835	SortaKinda/ViewComponents/SortControllerView.cs	83	translate	P0	Import		匯入	
+2ad1dd101e	SortaKinda/ViewComponents/SortControllerView.cs	84	translate	P0	Added {0} new sorting rules.		已新增 {0} 條新排序規則。	
+3ee1b73171	SortaKinda/ViewComponents/SortControllerView.cs	84	translate	P0	Import		匯入	
+d028ec4b16	SortaKinda/ViewComponents/SortControllerView.cs	99	translate	P0	Something went wrong trying to import rules, check you copied the code correctly.		匯入規則時發生錯誤，請確認代碼複製正確。	
+d760e439f7	SortaKinda/ViewComponents/SortControllerView.cs	100	log	-	Handled exception while importing rules.			
+a623f2b0b8	SortaKinda/ViewComponents/SortControllerView.cs	119	translate	P0	Exported {0} rules to clipboard.		已將 {0} 條規則匯出至剪貼簿。	
+01661e4184	SortaKinda/ViewComponents/SortControllerView.cs	119	translate	P0	Export		匯出	
+1252e424df	SortaKinda/ViewComponents/SortingRuleListView.cs	25	internal-id	-	RuleListChild			
+5e88c7fec8	SortaKinda/ViewComponents/SortingRuleListView.cs	51	preserve	-	AddNewRuleButton			
+b5bef9229d	SortaKinda/ViewComponents/SortingRuleListView.cs	54	preserve	-	N			
+b4f9e3fe20	SortaKinda/ViewComponents/SortingRuleListView.cs	55	preserve	-	New Rule			default rule name stored in configuration
+5630a7a3a8	SortaKinda/ViewComponents/SortingRuleListView.cs	76	internal-id	-				
+9d70d58c61	SortaKinda/ViewComponents/SortingRuleListView.cs	88	internal-id	-				
+a7fc042e37	SortaKinda/ViewComponents/SortingRuleListView.cs	100	internal-id	-				
+da5001350b	SortaKinda/ViewComponents/SortingRuleListView.cs	107	internal-id	-				
+f789ffa88f	SortaKinda/ViewComponents/SortingRuleListView.cs	133	translate	P1	Hold Shift + Control while clicking to delete this rule	Hold=按住#Addon:7793:0;!Control=加工精度#Addon:275:0	點擊時按住 Shift + Ctrl 以刪除此規則	
+88e122be3f	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	19	internal-id	-				
+54f6f158e4	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	29	translate	P1	Any Item	Item=物品#Addon:2167:0	任何物品	
+abf76f5e94	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	38	preserve	-	, 			
+3a1f4d2ab0	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	39	preserve	-	, 			
+ff1e382960	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	39	preserve	-	"""{0}"""			
+93e24b378a	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	40	preserve	-	, 			
+51f8f9fbd5	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	41	translate	P1	{0} ilvl → {1} ilvl	ilvl=品級#Addon:990:0	{0} 品級 → {1} 品級	
+bff26bec56	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	42	translate	P1	{0} gil → {1} gil	gil=Gil#Addon:830:0	{0} Gil → {1} Gil	
+904de31ba9	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	43	translate	P1	{0} lvl → {1} lvl	lvl=級#Addon:2502:0	{0} 級 → {1} 級	
+9ba11164b1	SortaKinda/ViewComponents/SortingRuleTooltipView.cs	46	preserve	-	\n			
+cb1b8476f1	SortaKinda/ViewComponents/SortingRuleView.cs	19	preserve	-	SortingRuleTabBar			
+200be67f0a	SortaKinda/ViewComponents/SortingRuleView.cs	31	translate	P1	Item Type Filter	!Item Type=按道具種類排序#Addon:4647:0	物品種類篩選	
+ab63abc407	SortaKinda/ViewComponents/SortingRuleView.cs	33	translate	P1	Allowed Item Types	Item=物品#Addon:2167:0	允許的物品種類	
+874dfe3731	SortaKinda/ViewComponents/SortingRuleView.cs	42	preserve	-	openItemTypeSelect			
+addd2fb3ea	SortaKinda/ViewComponents/SortingRuleView.cs	57	translate	P1	Item Name Filter	item name=道具名#Addon:3635:0	道具名篩選	
+e6bf4f738d	SortaKinda/ViewComponents/SortingRuleView.cs	61	translate	P1	Allowed Item Names	Item=道具名#Addon:2163:0	允許的道具名	
+5f61fd27f2	SortaKinda/ViewComponents/SortingRuleView.cs	73	internal-id	-				
+8b79603f81	SortaKinda/ViewComponents/SortingRuleView.cs	77	translate	P1	Nothing Filtered	!Nothing=無#Addon:622:0;!Nothing=取消#Addon:102441:0	未篩選任何項目	
+cac6b88815	SortaKinda/ViewComponents/SortingRuleView.cs	81	internal-id	-				
+d2198b7f08	SortaKinda/ViewComponents/SortingRuleView.cs	101	translate	P1	Supports Regex for item name filtering	item name=道具名#Addon:3635:0	道具名篩選支援正規表示式	
+4239fdc42d	SortaKinda/ViewComponents/SortingRuleView.cs	103	internal-id	-	##NewName			
+54234ae79d	SortaKinda/ViewComponents/SortingRuleView.cs	103	translate	P1	Item Name	item name=道具名#Addon:3635:0	道具名	
+3accb598c9	SortaKinda/ViewComponents/SortingRuleView.cs	114	preserve	-	AddNameButton			
+b1b8384ee6	SortaKinda/ViewComponents/SortingRuleView.cs	114	translate	P1	Add Name		新增名稱	
+7165ecb25e	SortaKinda/ViewComponents/SortingRuleView.cs	126	internal-id	-				
+e10043a652	SortaKinda/ViewComponents/SortingRuleView.cs	130	translate	P1	Nothing Filtered	!Nothing=無#Addon:622:0;!Nothing=取消#Addon:102441:0	未篩選任何項目	
+ccf593ca4a	SortaKinda/ViewComponents/SortingRuleView.cs	137	internal-id	-				
+1d54e37630	SortaKinda/ViewComponents/SortingRuleView.cs	156	translate	P1	Other Filters	Filters=篩選#Addon:16781:0	其他篩選	
+3037070c01	SortaKinda/ViewComponents/SortingRuleView.cs	162	translate	P1	Range Filters	Filters=篩選#Addon:16781:0	範圍篩選	
+92c9590821	SortaKinda/ViewComponents/SortingRuleView.cs	164	translate	P1	Item Rarity Filter	Item=物品#Addon:2167:0;Rarity=稀有度#Addon:1458:0	物品稀有度篩選	
+e80dd9d638	SortaKinda/ViewComponents/SortingRuleView.cs	175	preserve	-	{0}			
+49004c4f61	SortaKinda/ViewComponents/SortingRuleView.cs	188	translate	P1	Property Filters	Filters=篩選#Addon:16781:0	屬性篩選	
+97c0ce88a8	SortaKinda/ViewComponents/SortingRuleView.cs	194	translate	P1	Property Filters	Filters=篩選#Addon:16781:0	屬性篩選	
+88f276c971	SortaKinda/ViewComponents/SortingRuleView.cs	206	translate	P1	Sort Order		排序方式	
+311528d2b4	SortaKinda/ViewComponents/SortingRuleView.cs	212	translate	P1	Sort By		排序依據	
+e1e5f6b440	SortaKinda/ViewComponents/SortingRuleView.cs	214	translate	P1	Sort Options		排序選項	
+0412642467	SortaKinda/ViewComponents/SortingRuleView.cs	217	translate	P1	Order items using		物品排序依據	
+61bb96b532	SortaKinda/ViewComponents/SortingRuleView.cs	218	translate	P1	The primary property of an item to use for ordering		用於排序的物品主要屬性	
+85da1225fa	SortaKinda/ViewComponents/SortingRuleView.cs	226	translate	P1	Sort item by		物品排序方向	
+092ae96136	SortaKinda/ViewComponents/SortingRuleView.cs	227	translate	P1	Ascending: A -> Z\nDescending Z -> A	Ascending=昇冪#Addon:8043:0;Descending=降冪#Addon:8044:0	昇冪：A -> Z\n降冪：Z -> A	
+88d111a69b	SortaKinda/ViewComponents/SortingRuleView.cs	232	translate	P1	Fill inventory slots from		物品欄格子填入起點	
+f9a7ab1abd	SortaKinda/ViewComponents/SortingRuleView.cs	233	translate	P1	Top - Items are shifted to the top left-most slots\nBottom - Items are shifted to the bottom right-most slots	Items=物品#Addon:3650:0	上方 - 物品移往最左上方的格子\n下方 - 物品移往最右下方的格子	
+c78fd0a015	SortaKinda/ViewComponents/SortingRuleView.cs	244	preserve	-	{0}			
+43cc1f5c05	SortaKinda/Windows/ConfigurationWindow.cs	19	preserve	-	SortaKindaConfigTabBar			
+0d1e70d7f1	SortaKinda/Windows/ConfigurationWindow.cs	25	translate	P0	SortaKinda - Configuration Window		SortaKinda - 設定視窗	
+1f477d415e	SortaKinda/Windows/ConfigurationWindow.cs	33	translate	P1	Open Configuration Manager		開啟設定管理器	
+b2d3cfa7e1	SortaKinda/Windows/ConfigurationWindow.cs	40	preserve	-	/			
+2aaa082a56	SortaKinda/Windows/ConfigurationWindow.cs	71	translate	P1	Main Inventory	Inventory=物品#Addon:520:0	主物品欄	
+3228c628fb	SortaKinda/Windows/ConfigurationWindow.cs	80	translate	P1	Armory Inventory	!Inventory=物品#Addon:520:0;Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	the armoury chest
+4de4292fab	SortaKinda/Windows/ConfigurationWindow.cs	89	translate	P1	General Settings	General Settings=整體設定#Addon:14019:0	整體設定	
+c218ecf368	SortaKinda/Windows/ConfigurationWindow.cs	94	translate	P1	General Settings	General Settings=整體設定#Addon:14019:0	整體設定	
+2b27768763	SortaKinda/Windows/RuleConfigWindow.cs	21	translate	P0	SortaKinda Rule Configuration - {0}		SortaKinda 規則設定 - {0}	
+c3bb9bffc8	SortaKinda/Windows/RuleConfigWindow.cs	21	internal-id	-				
+86129edfbf	SortaKinda/Windows/RuleConfigWindow.cs	28	translate	P1	Additional Settings		其他設定	
+e9cdc9cd81	SortaKinda/Windows/RuleConfigWindow.cs	30	internal-id	-	Advanced Options			
+b98e37270d	SortaKinda/Windows/RuleConfigWindow.cs	45	internal-id	-	RuleConfigurationTabChild			
+f6da735e69	SortaKinda/Windows/RuleConfigWindow.cs	57	internal-id	-	Advanced Options	Advanced=高級#Addon:12387:0		popup ID, never drawn
+2f6034ea2b	SortaKinda/Windows/RuleConfigWindow.cs	60	translate	P1	Use Inclusive Logic		使用包含式邏輯	
+7c4d19330c	SortaKinda/Windows/RuleConfigWindow.cs	80	internal-id	-				
+09057a5799	SortaKinda/Windows/RuleConfigWindow.cs	88	internal-id	-				
+43789ba017	SortaKinda/Windows/RuleConfigWindow.cs	90	translate	P0	SortaKinda Rule Configuration - {0}		SortaKinda 規則設定 - {0}	
+12d95d6ab1	SortaKinda/Windows/RuleConfigWindow.cs	90	internal-id	-	###RuleConfig{0}##SortaKinda			
+91db08d758	SortaKinda/Windows/RuleConfigWindow.cs	97	translate	P1	Delete	Delete=刪除#Addon:68:0	刪除	
+c81da1241d	SortaKinda/Windows/RuleConfigWindow.cs	103	translate	P1	Hold Shift + Control while clicking to delete this rule	Hold=按住#Addon:7793:0;!Control=加工精度#Addon:275:0	點擊時按住 Shift + Ctrl 以刪除此規則	
+0a08b88d8d	SortaKinda/Windows/RuleConfigWindow.cs	110	internal-id	-				
+812a582032	SortaKinda/Windows/RuleConfigWindow.cs	118	translate	P1	Save	Save=保存#Addon:552:0	保存	
+ee52f96c2f	SortaKinda/Windows/RuleConfigWindow.cs	125	translate	P1	Save & Close	Save=保存#Addon:552:0	保存並關閉	
+03dcff9388	SortaKinda/Windows/TutorialWindow.cs	12	translate	P0	SortaKinda - Tutorial		SortaKinda - 教學	
+5fa811b0a6	SortaKinda/Windows/TutorialWindow.cs	17	preserve	-	TutorialTabBar			
+6e751ee85f	SortaKinda/Windows/TutorialWindow.cs	33	translate	P1	About		關於	
+740e8e5d38	SortaKinda/Windows/TutorialWindow.cs	47	translate	P1	Welcome to SortaKinda! A highly customizable inventory management tool.\n		歡迎使用 SortaKinda！一個高度可自訂的物品欄管理工具。\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+021e4905ac	SortaKinda/Windows/TutorialWindow.cs	48	translate	P1	This plugin was designed for you to define precisely what items you want to always be in specific sections of your inventory.\n\n	plugin=插件#glossary	這個插件的設計，讓你能精確定義哪些物品要一直放在物品欄的特定區塊。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+3cf3aed66e	SortaKinda/Windows/TutorialWindow.cs	49	translate	P1	SortaKinda has no relation to the built in 'isort' function. It does not interact with 'isort' in any way.\n		SortaKinda 與內建的「isort」功能無關，也不會以任何方式與「isort」互動。\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+0cd223edde	SortaKinda/Windows/TutorialWindow.cs	50	translate	P1	SortaKinda will override any other sorting systems you attempt to use.\n\n		SortaKinda 會覆蓋你嘗試使用的任何其他排序系統。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+7bdb2526dc	SortaKinda/Windows/TutorialWindow.cs	51	translate	P1	Automatic sort triggers are available in the general settings tab, these triggers allow SortaKinda to automatically re-sort your inventory as you are playing.\n\n	General Settings=整體設定#Addon:14019:0	整體設定分頁中提供自動排序觸發條件，這些觸發條件讓 SortaKinda 在你遊玩時自動重新整理物品欄。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+3f5b67576a	SortaKinda/Windows/TutorialWindow.cs	52	translate	P1	There may be times where SortaKinda might not catch a change, worry not as triggers should be frequent enough to sort things out on the next change.		有時 SortaKinda 可能沒有偵測到某個變更，不用擔心，觸發條件夠頻繁，下一次變更時就會整理好。	tutorial fragment; the const became a property concatenating Loc.T fragments
+5d6517aa7b	SortaKinda/Windows/TutorialWindow.cs	56	translate	P1	Sorting Rules		排序規則	
+577045ae45	SortaKinda/Windows/TutorialWindow.cs	70	translate	P1	Sorting rules are definitions for what items you want to allow into specific inventory slots.\n		排序規則定義了你允許哪些物品放入特定的物品欄格子。\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+da44343cdc	SortaKinda/Windows/TutorialWindow.cs	71	translate	P1	Rules are shown on the left side of the configuration window, new rules are added to the bottom of the list.\n\n	!Left Side=左邊數值#Addon:9478:0	規則顯示在設定視窗的左側，新規則會加到清單底部。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+395e2f8bfb	SortaKinda/Windows/TutorialWindow.cs	72	translate	P1	Rules can be deleted by pressing and holding Shift and Control at the same time, then clicking the trash icon. The 'Unsorted' rule can not be deleted.\n\n	!Control=加工精度#Addon:275:0	同時按住 Shift 與 Ctrl，再點擊垃圾桶圖示即可刪除規則。'Unsorted' 規則無法刪除。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+04aa344c6a	SortaKinda/Windows/TutorialWindow.cs	73	translate	P1	If multiple types of filters are used in the same rule, then an item will only be allowed if all filter types permit it.\n\n		如果同一條規則使用了多種篩選，只有所有篩選種類都允許的物品才會被允許。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+cdfa95120b	SortaKinda/Windows/TutorialWindow.cs	74	translate	P1	For example, if you set a rule with ItemType: Miscallany, and ItemRarity: Green, then only items that are both Miscellany AND Green rarity will be allowed in those slots.\n\n	Miscellany=雜貨#ItemUICategory:61:0	例如，若你設定一條規則為 ItemType：雜貨、ItemRarity：綠色，則只有同時是雜貨且稀有度為綠色的物品才會被允許放入那些格子。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+569ec31f62	SortaKinda/Windows/TutorialWindow.cs	75	translate	P1	Items that don't match any rules will be moved into the 'Unsorted' sections of your inventory. You must always have some inventory slots marked as 'Unsorted'.\n\n	Items=物品#Addon:3650:0;!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	不符合任何規則的物品會被移到物品欄的 'Unsorted' 區塊。你必須一直保留一些標記為 'Unsorted' 的物品欄格子。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+ba08e25928	SortaKinda/Windows/TutorialWindow.cs	76	translate	P1	If SortaKinda is unable to move an item out of a sorted section into a 'Unsorted' section, then it will act as if that item belongs in the sorted section and order it based on that sections rule.		如果 SortaKinda 無法把物品從已排序區塊移到 'Unsorted' 區塊，就會把該物品視為屬於該已排序區塊，並依該區塊的規則排序。	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+b030eb39cc	SortaKinda/Windows/TutorialWindow.cs	80	translate	P1	Using Rules		使用規則	
+ec3745b4e9	SortaKinda/Windows/TutorialWindow.cs	94	translate	P1	To use rules, you need to first select a rule on the left side of the configuration window.\n	!Left Side=左邊數值#Addon:9478:0	要使用規則，必須先在設定視窗的左側選擇一條規則。\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+77e1756bc8	SortaKinda/Windows/TutorialWindow.cs	95	translate	P1	The currently selected rule will have a filledin dot next to the color/name of the rule.\n\n		目前選擇的規則，其顏色／名稱旁會有一個實心圓點。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+2d0cd11006	SortaKinda/Windows/TutorialWindow.cs	96	translate	P1	Once you have a rule selected you can 'paint' your inventory slots on the right side of the configuration window. Painted slots do not have to be adjacent to each other.\n\n	!Right Side=右邊數值#Addon:9479:0	選擇規則後，你可以在設定視窗的右側「塗上」物品欄格子。塗上的格子不必彼此相鄰。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+771b55e3f2	SortaKinda/Windows/TutorialWindow.cs	97	translate	P1	Whenever a sort is triggered, items that match the rules of a painted inventory slot will try to be moved into those inventory slots, and then re-ordered according to the rule's settings.\n		每當觸發排序時，符合已塗格子規則的物品會嘗試移入那些格子，再依該規則的設定重新排序。\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+7ba2ac4165	SortaKinda/Windows/TutorialWindow.cs	98	translate	P1	Items that don't match a rule but are in a rules inventory slots will be moved out into 'Unsorted' slots.\n\n	Items=物品#Addon:3650:0	不符合規則但位於該規則物品欄格子中的物品，會被移到 'Unsorted' 格子。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+fb4461d8c4	SortaKinda/Windows/TutorialWindow.cs	99	translate	P1	You must always have some inventory slots marked as 'Unsorted'.	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你必須一直保留一些標記為 'Unsorted' 的物品欄格子。	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+9bbb24f827	SortaKinda/Windows/TutorialWindow.cs	103	translate	P1	Advanced Techniques	!Advanced=高級#Addon:12387:0	進階技巧	
+0abcb801f9	SortaKinda/Windows/TutorialWindow.cs	117	translate	P1	SortaKinda evaluates sorting rules in a specific order, 		SortaKinda 會依特定順序評估排序規則，	tutorial fragment; the const became a property concatenating Loc.T fragments
+dd023ff6de	SortaKinda/Windows/TutorialWindow.cs	118	translate	P1	this allows you to define rules in such a way that you can have items that match multiple rules always end up in one specific section of your inventory.\n\n		這讓你能以特定方式定義規則，使符合多條規則的物品一律落在物品欄的某個特定區塊。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+927e58e32b	SortaKinda/Windows/TutorialWindow.cs	119	translate	P1	Rules are evaluated from the top of the list (where 'Unsorted' is), to the bottom of the list (where the add new rule button is), 		規則從清單頂端（'Unsorted' 所在處）評估到清單底部（新增規則按鈕所在處），	tutorial fragment; the const became a property concatenating Loc.T fragments; 'Unsorted' is the default rule name, kept in English
+a18c0715ec	SortaKinda/Windows/TutorialWindow.cs	120	translate	P1	If an item would be allowed by multiple rules, the rule lowest in the list will get the item in the end.\n\n	!The End=結束！#Addon:13571:0;!The End=完成！#Addon:13572:0;!The End=終結時刻#Action:24858:0	如果一個物品同時被多條規則允許，最終會由清單中最下方的規則取得該物品。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+f95c83f648	SortaKinda/Windows/TutorialWindow.cs	121	translate	P1	You can use this characteristic of SortaKinda to define generalized sorting rules at the top of the list, and more specific sorting rules at the bottom of the list, 	!You=自己#Addon:1227:0;!You=自己拿著花束#Addon:1522:0	你可以利用 SortaKinda 的這個特性，在清單頂端定義較籠統的排序規則，在清單底部定義較具體的排序規則，	tutorial fragment; the const became a property concatenating Loc.T fragments
+b82278e7ef	SortaKinda/Windows/TutorialWindow.cs	122	translate	P1	any items that match the more specific rules at the bottom will have the items in the end.\n\n	!The End=結束！#Addon:13571:0;!The End=完成！#Addon:13572:0;!The End=終結時刻#Action:24858:0	符合底部較具體規則的物品，最終都會歸到那些規則。\n\n	tutorial fragment; the const became a property concatenating Loc.T fragments
+b166e9e802	SortaKinda/Windows/TutorialWindow.cs	123	translate	P1	In other words, you can consider the order the rules are in to be a soft-priority system, where the rules on the bottom are more important.	!the Order=下令#Action:8370:0	換句話說，你可以把規則的順序視為一種軟性優先順序系統，越下方的規則越重要。	tutorial fragment; the const became a property concatenating Loc.T fragments

@@ -22,7 +22,7 @@ public class ConfigurationWindow : Window {
         new GeneralConfigurationTab(),
     ]);
 
-    public ConfigurationWindow() : base("SortaKinda - Configuration Window", new Vector2(840.0f, 636.0f), true) {
+    public ConfigurationWindow() : base(Loc.T("SortaKinda - Configuration Window"), new Vector2(840.0f, 636.0f), true) {
         Flags |= ImGuiWindowFlags.NoScrollbar;
         Flags |= ImGuiWindowFlags.NoScrollWithMouse;
 
@@ -30,7 +30,7 @@ public class ConfigurationWindow : Window {
         
         TitleBarButtons.Add(new TitleBarButton {
             Icon = FontAwesomeIcon.Cog,
-            ShowTooltip = () => ImGui.SetTooltip("Open Configuration Manager"),
+            ShowTooltip = () => ImGui.SetTooltip(Loc.T("Open Configuration Manager")),
             Click = _ => System.WindowManager.AddWindow(new ConfigurationManagerWindow(), WindowFlags.OpenImmediately),
             IconOffset = new Vector2(2.0f, 2.0f),
         });
@@ -68,7 +68,7 @@ public class ConfigurationWindow : Window {
 }
 
 public class MainInventoryTab : IInventoryConfigurationTab {
-    public string Name => "Main Inventory";
+    public string Name => Loc.T("Main Inventory");
     
     public bool Disabled => false;
     
@@ -77,7 +77,7 @@ public class MainInventoryTab : IInventoryConfigurationTab {
 }
 
 public class ArmoryInventoryTab : IInventoryConfigurationTab {
-    public string Name => "Armory Inventory";
+    public string Name => Loc.T("Armory Inventory");
     
     public bool Disabled => false;
     
@@ -86,12 +86,12 @@ public class ArmoryInventoryTab : IInventoryConfigurationTab {
 }
 
 public class GeneralConfigurationTab : ITabItem {
-    public string Name => "General Settings";
+    public string Name => Loc.T("General Settings");
     
     public bool Disabled => false;
     
     public void Draw() {
-        ImGuiTweaks.Header("General Settings");
+        ImGuiTweaks.Header(Loc.T("General Settings"));
         using var indent = ImRaii.PushIndent();
         
         SortaKindaPlugin.DrawConfig();

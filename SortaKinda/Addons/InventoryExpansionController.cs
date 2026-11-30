@@ -22,10 +22,10 @@ public unsafe class InventoryExpansionController : AddonController<AddonInventor
 		if (targetNode is null) return;
 
 		sortButton = new TextButtonNode {
-			Label = "Sort",
+			Label = Loc.T("Sort"),
 			Size = new Vector2(100.0f, 28.0f),
 			Position = new Vector2(19.0f, 742.0f),
-			Tooltip = "SortaKinda: Sort all Inventories",
+			Tooltip = Loc.T("SortaKinda: Sort all Inventories"),
 			IsVisible = true,
 		};
 

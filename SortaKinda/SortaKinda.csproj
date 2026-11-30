@@ -8,4 +8,8 @@
         <ProjectReference Include="..\KamiLib\KamiLib.csproj" />
         <ProjectReference Include="..\KamiToolKit\KamiToolKit.csproj" />
     </ItemGroup>
+
+    <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
+    </ItemGroup>
 </Project>

@@ -28,9 +28,9 @@ public class SortingRuleView(SortingRule rule) {
 }
 
 public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTab {
-    public string Name => "Item Type Filter";
+    public string Name => Loc.T("Item Type Filter");
     
-    public string FirstLabel => "Allowed Item Types";
+    public string FirstLabel => Loc.T("Allowed Item Types");
 
     public bool Disabled => false;
 
@@ -54,11 +54,11 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
     private UserRegex newRegex = new();
     private bool setNameFocus = true;
 
-    public string Name => "Item Name Filter";
+    public string Name => Loc.T("Item Name Filter");
     
     public bool Disabled => false;
     
-    public string FirstLabel => "Allowed Item Names";
+    public string FirstLabel => Loc.T("Allowed Item Names");
     
     public SortingRule SortingRule { get; } = rule;
 
@@ -74,7 +74,7 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
         if (!child) return;
         
         if (SortingRule.AllowedNameRegexes.Count is 0) {
-            ImGui.TextColored(KnownColor.Orange.Vector(), "Nothing Filtered");
+            ImGui.TextColored(KnownColor.Orange.Vector(), Loc.T("Nothing Filtered"));
         }
 
         foreach (var userRegex in SortingRule.AllowedNameRegexes) {
@@ -98,9 +98,9 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
             setNameFocus = false;
         }
 
-        ImGui.TextColored(KnownColor.Gray.Vector(), "Supports Regex for item name filtering");
+        ImGui.TextColored(KnownColor.Gray.Vector(), Loc.T("Supports Regex for item name filtering"));
 
-        if (UserRegex.DrawRegexInput("##NewName", ref newRegex, "Item Name", null, ImGui.GetContentRegionAvail().X - buttonSize.X - ImGui.GetStyle().ItemSpacing.X, ImGui.GetColorU32(KnownColor.OrangeRed.Vector()))) {
+        if (UserRegex.DrawRegexInput("##NewName", ref newRegex, Loc.T("Item Name"), null, ImGui.GetContentRegionAvail().X - buttonSize.X - ImGui.GetStyle().ItemSpacing.X, ImGui.GetColorU32(KnownColor.OrangeRed.Vector()))) {
             if (newRegex.Regex is not null) {
                 SortingRule.AllowedNameRegexes.Add(newRegex);
                 newRegex = new UserRegex();
@@ -111,7 +111,7 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
         ImGui.SameLine();
 
         using var disabled = ImRaii.Disabled(newRegex.Regex is null || newRegex.Text.IsNullOrEmpty());
-        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Plus, "AddNameButton", buttonSize, "Add Name")) {
+        if (ImGuiTweaks.IconButtonWithSize(Service.PluginInterface.UiBuilder.IconFontFixedWidthHandle, FontAwesomeIcon.Plus, "AddNameButton", buttonSize, Loc.T("Add Name"))) {
             if (newRegex.Regex is not null) {
                 SortingRule.AllowedNameRegexes.Add(newRegex);
                 newRegex = new UserRegex();
@@ -127,7 +127,7 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
         if (!itemFilterChild) return;
         
         if (SortingRule.AllowedItemTypes.Count is 0) {
-            ImGui.TextColored(KnownColor.Orange.Vector(), "Nothing Filtered");
+            ImGui.TextColored(KnownColor.Orange.Vector(), Loc.T("Nothing Filtered"));
         }
         
         foreach (var category in SortingRule.AllowedItemTypes) {
@@ -153,15 +153,15 @@ public class ItemTypeFilterTab(SortingRule rule) : IOneColumnRuleConfigurationTa
 }
 
 public class OtherFiltersTab(SortingRule rule) : ITwoColumnRuleConfigurationTab {
-    public string Name => "Other Filters";
+    public string Name => Loc.T("Other Filters");
     
     public bool Disabled => false;
     
     public SortingRule SortingRule { get; } = rule;
     
-    public string FirstLabel => "Range Filters";
+    public string FirstLabel => Loc.T("Range Filters");
     
-    public string SecondLabel => "Item Rarity Filter";
+    public string SecondLabel => Loc.T("Item Rarity Filter");
 
     public void DrawLeftSideContents() {
         SortingRule.LevelFilter.DrawConfig();
@@ -172,26 +172,26 @@ public class OtherFiltersTab(SortingRule rule) : ITwoColumnRuleConfigurationTab 
     public void DrawRightSideContents() {
         foreach (var enumValue in Enum.GetValues<ItemRarity>()) {
             var enabled = SortingRule.AllowedItemRarities.Contains(enumValue);
-            if (ImGuiComponents.ToggleButton($"{enumValue.GetDescription()}", ref enabled)) {
+            if (ImGuiComponents.ToggleButton($"{Loc.T(enumValue.GetDescription())}", ref enabled)) {
                 if (enabled) SortingRule.AllowedItemRarities.Add(enumValue);
                 if (!enabled) SortingRule.AllowedItemRarities.Remove(enumValue);
             }
 
             ImGui.SameLine();
             ImGui.SetCursorPosY(ImGui.GetCursorPosY() + 3.0f);
-            ImGui.TextUnformatted(enumValue.GetDescription());
+            ImGui.TextUnformatted(Loc.T(enumValue.GetDescription()));
         }
     }
 }
 
 public class ToggleFiltersTab(SortingRule rule) : IOneColumnRuleConfigurationTab {
-    public string Name => "Property Filters";
+    public string Name => Loc.T("Property Filters");
     
     public bool Disabled => false;
     
     public SortingRule SortingRule { get; } = rule;
     
-    public string FirstLabel => "Property Filters";
+    public string FirstLabel => Loc.T("Property Filters");
     
     public void DrawContents() {
         SortingRule.UntradableFilter.DrawConfig();
@@ -203,19 +203,19 @@ public class ToggleFiltersTab(SortingRule rule) : IOneColumnRuleConfigurationTab
 }
 
 public class SortOrderTab(SortingRule rule) : ITwoColumnRuleConfigurationTab {
-    public string Name => "Sort Order";
+    public string Name => Loc.T("Sort Order");
     
     public bool Disabled => false;
     
     public SortingRule SortingRule { get; } = rule;
     
-    public string FirstLabel => "Sort By";
+    public string FirstLabel => Loc.T("Sort By");
     
-    public string SecondLabel => "Sort Options";
+    public string SecondLabel => Loc.T("Sort Options");
 
     public void DrawLeftSideContents() {
-        ImGui.Text("Order items using");
-        ImGuiComponents.HelpMarker("The primary property of an item to use for ordering");
+        ImGui.Text(Loc.T("Order items using"));
+        ImGuiComponents.HelpMarker(Loc.T("The primary property of an item to use for ordering"));
         var sortMode = SortingRule.SortMode;
         DrawRadioEnum(ref sortMode);
 
@@ -223,14 +223,14 @@ public class SortOrderTab(SortingRule rule) : ITwoColumnRuleConfigurationTab {
     }
 
     public void DrawRightSideContents() {
-        ImGui.Text("Sort item by");
-        ImGuiComponents.HelpMarker("Ascending: A -> Z\nDescending Z -> A");
+        ImGui.Text(Loc.T("Sort item by"));
+        ImGuiComponents.HelpMarker(Loc.T("Ascending: A -> Z\nDescending Z -> A"));
         var sortDirection = SortingRule.Direction;
         DrawRadioEnum(ref sortDirection);
 
         ImGuiHelpers.ScaledDummy(8.0f);
-        ImGui.Text("Fill inventory slots from");
-        ImGuiComponents.HelpMarker("Top - Items are shifted to the top left-most slots\nBottom - Items are shifted to the bottom right-most slots");
+        ImGui.Text(Loc.T("Fill inventory slots from"));
+        ImGuiComponents.HelpMarker(Loc.T("Top - Items are shifted to the top left-most slots\nBottom - Items are shifted to the bottom right-most slots"));
         var fillMode = SortingRule.FillMode;
         DrawRadioEnum(ref fillMode);
 
@@ -241,7 +241,7 @@ public class SortOrderTab(SortingRule rule) : ITwoColumnRuleConfigurationTab {
     private static void DrawRadioEnum<T>(ref T configValue) where T : Enum {
         foreach (Enum value in Enum.GetValues(configValue.GetType())) {
             var isSelected = Convert.ToInt32(configValue);
-            if (ImGui.RadioButton($"{value.GetDescription()}##{configValue.GetType()}", ref isSelected, Convert.ToInt32(value))) {
+            if (ImGui.RadioButton($"{Loc.T(value.GetDescription())}##{configValue.GetType()}", ref isSelected, Convert.ToInt32(value))) {
                 configValue = (T) value;
             }
         }

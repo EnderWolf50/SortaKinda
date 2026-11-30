@@ -27,10 +27,10 @@ public unsafe class ArmouryBoardController : AddonController<AddonInventoryExpan
 		}
 		
 		sortButton = new TextButtonNode {
-			Label = "Sort",
+			Label = Loc.T("Sort"),
 			Size = new Vector2(100.0f, 28.0f),
 			Position = new Vector2(19.0f, 566.0f),
-			Tooltip = "SortaKinda: Sort all Inventories",
+			Tooltip = Loc.T("SortaKinda: Sort all Inventories"),
 			IsVisible = true,
 		};
 		
