@@ -2,14 +2,14 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/MidoriKami/SortaKinda> (remote `origin`, default branch `master`). The branch preserves the upstream source, not a third-party derivative.
+- Upstream: <https://github.com/MidoriKami/SortaKinda> (remote `upstream`, default branch `master`). The fork is remote `origin`. The branch preserves the upstream source, not a third-party derivative.
 - Base: `e5b566d79c5ec482accbc059ff68914bc71e5134` ("Update libs", 2025-08-13). No tag. At this commit the project uses `Dalamud.NET.Sdk/13.0.0`, `Version` `2.1.1.5`, and MSBuild evaluates the target framework to `net9.0-windows`.
 - Evidence: the next upstream commit moving `Dalamud.NET.Sdk` is `96e95fe5fd00a7d2b3f9441e520d99caa6bc7463` ("API14", 2025-12-19), whose first parent is the base. It moves the SDK from `13.0.0` to `14.0.1` and advances both submodules.
 - Submodules: `KamiLib` pinned at `4b9b72d59b5f46dcdce0416e070ea6328738205a` (<https://github.com/MidoriKami/KamiLib>), unmodified. `KamiToolKit` now points at the fork <https://github.com/EnderWolf50/KamiToolKit>, branch `api13`, commit `958d7b0c2398d7d1ad39996968b988cdace6c702`: upstream `bce6b011ae3fe7cbf4585d65f5418512083173b5` (<https://github.com/MidoriKami/KamiToolKit>, "Rewrite NativeListController", 2025-08-10) plus the patch under Changes.
 - The base predates the Taiwan 7.3.5 game-version baseline used by this environment.
 - Signatures: SortaKinda has no hard-coded signatures at the base. The pinned `KamiToolKit` has three nullable experimental signatures; no newer signatures were copied in, and their runtime resolution is unverified.
 - Other remotes compared: upstream `KamiToolKit` commit `6b59791656d461e270a00c1e9e0e62c56ffeebc7` ("Update for ClientStructs Breaking Changes", 2025-09-02), which makes the same `ushort` correction as the patch below.
-- Local commits on `api13`: none.
+- Local commits on `api13`: `a5ded03` (the changes below) and the record commit `a9e1e3a`.
 
 ## Changes
 
