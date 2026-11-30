@@ -64,7 +64,7 @@ f22aa1a2d5	SortaKinda/Modules/ModuleBase.cs	84	log	-	[{0}] Loading Module
 8b8512c26a	SortaKinda/Modules/ModuleBase.cs	137	preserve	-	{0}.config.json			
 67ff432537	SortaKinda/Modules/ModuleBase.cs	141	preserve	-	MainInventory			
 a5f16aded4	SortaKinda/Modules/ModuleBase.cs	144	preserve	-	ArmoryInventory			
-17732f819f	SortaKinda/SortaKinda.json	4	hardcoded	P0	Total customization of your inventory		完全自訂你的物品欄	
+17732f819f	SortaKinda/SortaKinda.json	4	hardcoded	P0	Total customization of your inventory	!customization=外貌#glossary	完全自訂你的物品欄	
 55653d3a2e	SortaKinda/SortaKinda.json	5	hardcoded	P0	Sort your inventory however you want and keep it sorted.		依你想要的方式整理物品欄，並讓它保持整理好的狀態。	
 3bcb2af9ed	SortaKinda/SortaKindaPlugin.cs	31	preserve	-	sortakinda			command
 61c859d126	SortaKinda/SortaKindaPlugin.cs	31	preserve	-	sorta			command
