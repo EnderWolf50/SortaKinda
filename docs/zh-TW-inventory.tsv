@@ -77,7 +77,7 @@ b27ab84070	SortaKinda/SortaKindaPlugin.cs	130	translate	P1	Sort on Item Changed	
 39292d3423	SortaKinda/SortaKindaPlugin.cs	131	translate	P1	Sort on Item Moved	Item=物品#Addon:2167:0	物品移動時排序	
 0c74076ec8	SortaKinda/SortaKindaPlugin.cs	132	translate	P1	Sort on Item Merged	Item=物品#Addon:2167:0	物品合併時排序	
 b24caad4df	SortaKinda/SortaKindaPlugin.cs	133	translate	P1	Sort on Item Split	Item=物品#Addon:2167:0	物品拆分時排序	
-a85210bc55	SortaKinda/SortaKindaPlugin.cs	134	translate	P1	Sort on Zone Change		切換區域時排序	
+a85210bc55	SortaKinda/SortaKindaPlugin.cs	134	translate	P1	Sort on Zone Change	zone=區域#glossary	切換區域時排序	
 10bb12240a	SortaKinda/SortaKindaPlugin.cs	135	translate	P1	Sort on Job Change	JOB CHANGE=更換特職#Addon:1124:0	更換特職時排序	
 e01942d530	SortaKinda/SortaKindaPlugin.cs	136	translate	P1	Sort on Login	Login=登入#Addon:2580:0	登入時排序	
 f78b77186b	SortaKinda/SortaKindaPlugin.cs	137	translate	P1	Reorder Unsorted Items	Items=物品#Addon:3650:0	重新排序 Unsorted 物品	'Unsorted' is the default rule name, kept in English
