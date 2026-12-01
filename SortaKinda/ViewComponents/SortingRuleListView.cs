@@ -107,7 +107,7 @@ public class SortingRuleListView(SortController sortController, List<SortingRule
         ImGui.ColorEdit4($"##{rule.Id}ColorEdit", ref ruleColor, ImGuiColorEditFlags.NoPicker | ImGuiColorEditFlags.NoInputs | ImGuiColorEditFlags.NoTooltip);
 
         ImGui.SameLine();
-        ImGui.TextUnformatted(rule.Name);
+        ImGui.TextUnformatted(rule.Id == SortController.DefaultId ? Loc.T(rule.Name) : rule.Name);
 
         ImGui.BeginDisabled(rule.Id is SortController.DefaultId);
         DrawDeleteButton(index);

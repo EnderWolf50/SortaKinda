@@ -21,7 +21,7 @@ public class SortingRuleTooltipView(SortingRule sortingRule) {
         }
 
         ImGui.SameLine();
-        ImGui.Text(sortingRule.Name);
+        ImGui.Text(sortingRule.Id == SortController.DefaultId ? Loc.T(sortingRule.Name) : sortingRule.Name);
 
         if (sortingRule.Id is not SortController.DefaultId) {
             var itemFiltersString = GetAllowedItemsString();

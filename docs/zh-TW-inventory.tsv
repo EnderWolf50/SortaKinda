@@ -48,9 +48,9 @@ bc2bed643a	SortaKinda/Controllers/InventoryController.cs	34	log	-	Type Not Imple
 f260c4a42d	SortaKinda/Controllers/InventorySorter.cs	27	log	-	Sorting Inventory: {0}			
 c509af26f0	SortaKinda/Controllers/InventorySorter.cs	45	log	-	Sorted {0} in {1}ms			
 c52ff4b80f	SortaKinda/Controllers/InventorySorter.cs	46	log	-	Exception Caught During Sorting '{0}'	Caught=釣魚數#Addon:13635:0		
-f9fd667c43	SortaKinda/Controllers/SortController.cs	16	preserve	-	Unsorted			default rule name stored in configuration
+f9fd667c43	SortaKinda/Controllers/SortController.cs	16	translate	P1	Unsorted		未分類	default rule name stored in configuration; wrapped at use for the default rule only: SortaKinda/ViewComponents/SortingRuleListView.cs:110, SortingRuleTooltipView.cs:24
 2a1a3536d3	SortaKinda/Controllers/SortController.cs	22	internal-id	-	Default			DefaultId
-d3ac5eed3f	SortaKinda/Controllers/SortController.cs	35	preserve	-	Unsorted			default rule name stored in configuration
+d3ac5eed3f	SortaKinda/Controllers/SortController.cs	35	translate	P1	Unsorted		未分類	default rule name stored in configuration; wrapped at use for the default rule only: SortaKinda/ViewComponents/SortingRuleListView.cs:110, SortingRuleTooltipView.cs:24
 c425df526e	SortaKinda/Controllers/SortController.cs	62	parser	-	Unsorted			
 3b5554a8a0	SortaKinda/Controllers/SortController.cs	68	preserve	-	SortingRules.config.json			
 c076c539ad	SortaKinda/Controllers/SortController.cs	71	preserve	-	SortingRules.config.json			

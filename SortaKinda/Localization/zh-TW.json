@@ -104,6 +104,7 @@
   "Top - Items are shifted to the top left-most slots\nBottom - Items are shifted to the bottom right-most slots": "上方 - 物品移往最左上方的格子\n下方 - 物品移往最右下方的格子",
   "Tried to import sorting rules, but got nothing, try copying the code again.": "嘗試匯入排序規則，但沒有取得任何內容，請再次複製代碼。",
   "Unique": "珍稀",
+  "Unsorted": "未分類",
   "Untradable": "獨佔",
   "Use Inclusive Logic": "使用包含式邏輯",
   "Using Rules": "使用規則",

@@ -18,6 +18,7 @@
 - Traditional Chinese (Taiwan) interface localization: added `SortaKinda/Loc.cs`, embedded `SortaKinda/Localization/zh-TW.json` (119 catalog entries) in `SortaKinda/SortaKinda.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped the player-facing strings of `SortaKindaPlugin.cs`, `Addons/`, `Classes/RangeFilter.cs`, `Classes/ToggleFilter.cs`, `ViewComponents/` and `Windows/` in `Loc.T`/`Loc.F`, active only while Dalamud's `UiLanguage` is `tw`. `[Description]` enum labels and `RangeFilter` labels, which are stored in configuration, stay English in source and are translated where drawn; the tutorial texts became properties joining `Loc.T` fragments. Default rule names (`Unsorted`, `New Rule`) stay English, since they are stored in configuration. Hard-coded: `Punchline` and `Description` in `SortaKinda/SortaKinda.json`. Strings inside the `KamiLib` and `KamiToolKit` submodules stay English.
 
 These are the three call sites of the old overload. The patch takes only this type correction from `6b59791` instead of advancing the submodule through unrelated later changes. `.gitmodules` points `KamiToolKit` at the fork, so `git submodule update --init` checks out the patched commit.
+- Traditional Chinese gap round (2026-12-01): the default sorting rule's stored name `Unsorted` is translated where it is drawn, for the default rule only (`ViewComponents/SortingRuleListView.cs`, `SortingRuleTooltipView.cs`); the configuration keeps the English name. The catalog has 120 entries. KamiLib's own configuration-manager text stays English (submodule, not forked).
 
 ## Build and package
 
@@ -44,6 +45,8 @@ ZIP timestamps are not deterministic, so a rebuild can change the checksum. Re-c
 ## Runtime verification
 
 Confirmed in game: none. A build and an API 13 manifest do not prove game-binary or UI-layout compatibility.
+
+Pending for the gap round: with Dalamud's language `tw`, check the rule list and the rule tooltip show 未分類 for the default rule while a rule you named yourself keeps its name; with English, the default rule reads Unsorted.
 
 Pending in the Taiwan client:
 
